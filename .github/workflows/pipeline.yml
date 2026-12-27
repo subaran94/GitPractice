@@ -43,7 +43,7 @@ jobs:
         run: ls -la
       #check python syntax
       - name: Validate python files
-        run: python -a compileall -q login.py
+        run: python -m compileall -q login.py
       #Success Message
       - name: pipeline completed
         run: echo "GitPractice CI pipeline completed"
