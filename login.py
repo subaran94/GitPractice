@@ -5,8 +5,6 @@ def login(username, password):
         return "Login successful!"
     else:
         return "Invalid username or password."
-    elif username == "user" and password == "userpass":
-        return "Login successful!"  
 def logout():
     return "You have been logged out."
 def reset_password(username, old_password, new_password):
