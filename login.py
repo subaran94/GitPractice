@@ -18,6 +18,11 @@ def reset_password(username, old_password, new_password):
         return "Password reset successful!"
     else:
         return "Invalid username or password."
-    
+def forgot_password(username):
+    # Check if the username exists
+    if username == "admin" or username == "user":
+        return "Password reset link has been sent to your email."
+    else:
+        return "Username not found."
 
 
